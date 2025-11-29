@@ -1,0 +1,7 @@
+jzuluaga,P@ssw0rd123!,true
+mbedoya,S0yS3gur02025*,true
+alopez,Cl@ve2025!,true
+cgarcia,M1P@ssword#,true
+drodriguez,S3gur1d@d99,true
+emartinez,T3st1ng2025$,false
+fperez,Us3r@cc3ss!,true

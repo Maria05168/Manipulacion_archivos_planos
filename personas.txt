@@ -1,0 +1,4 @@
+1,Pedro,Martinez,3001234567,Cartagena,13990.00
+3,Carmen,Gutierrez,3205551234,Palmira,1000.00
+4,Juan,Fernandez,3205654545,Bogota,77799.00
+70,Alejandra,Ramirez,3116552121,Medellin,5001.00

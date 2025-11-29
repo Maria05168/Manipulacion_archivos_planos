@@ -1,0 +1,17 @@
+# Ignorar archivos multimedia y PDF
+audio.mp4
+*.pdf
+Taller #6 - Archivos Planos.pdf
+
+# Ignorar archivo de solución específico
+TALLER 29.sln
+taller29.sln
+
+# Ignorar carpetas de compilación
+bin/
+obj/
+
+# Ignorar archivos de sistema
+*.suo
+*.user
+.vs/

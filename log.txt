@@ -1,0 +1,28 @@
+[2025-11-27 00:03:39][Usuario: fperez][LOGIN EXITOSO]
+[2025-11-27 00:06:41][Usuario: fperez][CREAR] Nueva persona creada - ID: 1314, Nombre: Antonio Perez Urrutia
+[2025-11-27 00:07:01][Usuario: fperez][LISTAR] Consultó listado de personas - Total: 4
+[2025-11-27 00:07:10][Usuario: fperez][BUSCAR] Búsqueda sin resultados - ID: 3232
+[2025-11-27 00:07:36][Usuario: fperez][BUSCAR] Persona encontrada - ID: 1, Nombre: Juan Zuluaga
+[2025-11-27 00:08:29][Usuario: fperez][EDITAR] Persona editada - ID: 1, Nombre: Santiago Martinez
+[2025-11-27 00:08:32][Usuario: fperez][INFORME] Informe por ciudad generado - Total General: 28,290.00
+[2025-11-29 01:10:08][Usuario: fperez][LOGIN EXITOSO]
+[2025-11-29 01:10:19][Usuario: fperez][LOGIN FALLIDO] - Contraseña incorrecta - Intento 1 de 3
+[2025-11-29 01:10:23][Usuario: fperez][LOGIN EXITOSO]
+[2025-11-29 01:10:58][Usuario: fperez][ELIMINAR] Persona eliminada - ID: 2, Nombre: Luisa Calle
+[2025-11-29 01:13:55][Usuario: fperez][CREAR] Nueva persona creada - ID: 4, Nombre: Juan Fernandez
+[2025-11-29 01:36:39][Usuario: fperez][LOGIN FALLIDO] - Contraseña incorrecta - Intento 1 de 3
+[2025-11-29 01:36:45][Usuario: sfsdf][LOGIN FALLIDO] - Usuario no existe
+[2025-11-29 01:36:52][Usuario: fperez][LOGIN EXITOSO]
+[2025-11-29 01:37:48][Usuario: fperez][INFORME] Informe por ciudad generado - Total General: 102,089.00
+[2025-11-29 01:38:09][Usuario: fperez][EDITAR] Persona editada - ID: 1, Nombre: Pedro Martinez
+[2025-11-29 01:39:56][Usuario: fperez][CREAR] Nueva persona creada - ID: 70, Nombre: Sandra Ramirez
+[2025-11-29 01:40:14][Usuario: fperez][LISTAR] Consultó listado de personas - Total: 5
+[2025-11-29 01:40:31][Usuario: fperez][LISTAR] Consultó listado de personas - Total: 5
+[2025-11-29 01:40:45][Usuario: fperez][BUSCAR] Persona encontrada - ID: 3, Nombre: Carmen Gutierrez
+[2025-11-29 01:40:55][Usuario: fperez][BUSCAR] Búsqueda sin resultados - ID: 414
+[2025-11-29 01:41:15][Usuario: fperez][EDITAR] Intento fallido - ID no encontrado: 7
+[2025-11-29 01:41:48][Usuario: fperez][EDITAR] Persona editada - ID: 70, Nombre: Alejandra Ramirez
+[2025-11-29 01:42:24][Usuario: fperez][ELIMINAR] Intento fallido - ID no encontrado: 131
+[2025-11-29 01:42:39][Usuario: fperez][ELIMINAR] Persona eliminada - ID: 1314, Nombre: Antonio Perez Urrutia
+[2025-11-29 01:43:02][Usuario: fperez][INFORME] Informe por ciudad generado - Total General: 97,790.00
+[2025-11-29 01:43:56][Usuario: fperez][SALIR] Usuario cerró sesión
